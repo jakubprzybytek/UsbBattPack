@@ -64,8 +64,8 @@ all: main-build
 main-build: USB\ PD.elf secondary-outputs
 
 # Tool invocations
-USB\ PD.elf USB\ PD.map: $(OBJS) $(USER_OBJS) C:\_Me\Projects\USB\ PD\STM32CubeIDE\STM32L422KBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "USB PD.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\_Me\Projects\USB PD\STM32CubeIDE\STM32L422KBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="USB PD.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+USB\ PD.elf USB\ PD.map: $(OBJS) $(USER_OBJS) D:\Workspace\UsbBattPack\STM32CubeIDE\STM32L422KBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "USB PD.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\Workspace\UsbBattPack\STM32CubeIDE\STM32L422KBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="USB PD.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
